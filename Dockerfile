@@ -10,6 +10,6 @@ RUN tar -xzf bot.tar.gz
 
 WORKDIR /app/View-Saver/music_editor_bot
 
-RUN pip install –no-cache-dir -r requirements.txt
+RUN pip install -r requirements.txt
 
 CMD [“python”, “main.py”]
